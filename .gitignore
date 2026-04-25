@@ -1,2 +1,11 @@
 CMakeFiles/
 CMakeCache.txt
+CMakeFiles/
+CMakeCache.txt
+Makefile
+cmake_install.cmake
+code
+*.o
+*.obj
+*.exe
+build/
